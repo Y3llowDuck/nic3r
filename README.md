@@ -1,6 +1,13 @@
+﻿> ### This project has moved
+>
+> **It now lives in [Y3llowDuck/Tools](https://github.com/Y3llowDuck/Tools/tree/main/nic3r).**
+>
+> This repository is **archived and read-only**. Nothing has been deleted, and this page stays up so existing links, clones and forks keep working. Future updates happen in the new location.
+
+---
 # nic3r
 
-> A nicer ASPX web shell — because they're all ugly.
+> A nicer ASPX web shell â€” because they're all ugly.
 
 ---
 
@@ -8,13 +15,13 @@
 
 **nic3r** is a single-file ASPX web shell with a dark terminal UI. Drop the `.aspx` file onto an IIS server and you get a clean, browser-based command interface with zero dependencies and zero setup. Perfect for OSCP or OSEP exam situations where you need a web shell. So you can perform further Windows enumeration or even obtain a fully interactive reverse shell.
 
-It supports two execution modes selectable per command — classic `cmd.exe` and PowerShell — and renders output in a scrollable `<pre>` block so even verbose results stay readable.
+It supports two execution modes selectable per command â€” classic `cmd.exe` and PowerShell â€” and renders output in a scrollable `<pre>` block so even verbose results stay readable.
 
 ---
 
 ## Features
 
-- Single `.aspx` file — upload and go, nothing else needed
+- Single `.aspx` file â€” upload and go, nothing else needed
 - `cmd.exe` and `PowerShell` modes, switchable from the dropdown
 - PowerShell runs with `-Sta -Nop -NonInteractive -WindowStyle Hidden` for clean output
 - Scrollable output block with a capped max height
@@ -25,11 +32,11 @@ It supports two execution modes selectable per command — classic `cmd.exe` and
 
 ## Screenshots
 
-**PowerShell mode — `Get-Date`**
+**PowerShell mode â€” `Get-Date`**
 
 ![PowerShell Get-Date](https://raw.githubusercontent.com/Y3llowDuck/nic3r/main/date.png)
 
-**cmd mode — `whoami`**
+**cmd mode â€” `whoami`**
 
 ![cmd whoami](https://raw.githubusercontent.com/Y3llowDuck/nic3r/main/whoami.png)
 
@@ -62,7 +69,7 @@ The color scheme lives entirely in CSS custom properties at the top of the file,
 
 ---
 
-## ⚠️ Disclaimer
+## âš ï¸ Disclaimer
 
 This tool is for **authorized penetration testing and CTF environments only**. Do not deploy on systems you do not own or have explicit written permission to test. Unauthorized use is illegal.
 
@@ -70,4 +77,4 @@ This tool is for **authorized penetration testing and CTF environments only**. D
 
 ## License
 
-GPL-3.0 — see [LICENSE](LICENSE) for details.
+GPL-3.0 â€” see [LICENSE](LICENSE) for details.
